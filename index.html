@@ -1,14 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Cadastro</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff69b4, #000);
+    }
+
+    .container{
+      width: 400px;
+      background: #111;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+    }
+
+    h1{
+      color: #ff69b4;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .input-group{
+      margin-bottom: 18px;
+    }
+
+    label{
+      display: block;
+      color: white;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    input{
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: #222;
+      color: white;
+      outline: none;
+      border: 2px solid transparent;
+      transition: 0.3s;
+    }
+
+    input:focus{
+      border-color: #ff69b4;
+      box-shadow: 0 0 10px rgba(255,105,180,0.6);
+    }
+
+    button{
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover{
+      background: #ff1493;
+      transform: scale(1.02);
+    }
+  </style>
 </head>
+
 <body>
-    <h1>confia baixa ai</h1>
+
+  <div class="container">
+    <h1>Cadastro</h1>
+
+    <form>
+      <div class="input-group">
+        <label>Nome Completo</label>
+        <input type="text" required>
+      </div>
+
+      <div class="input-group">
+        <label>CPF</label>
+        <input type="text" required>
+      </div>
+
+      <div class="input-group">
+        <label>Data de Nascimento</label>
+        <input type="date" required>
+      </div>
+
+      <div class="input-group">
+        <label>Telefone</label>
+        <input type="tel" required>
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" required>
+      </div>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+  </div>
+
 </body>
 </html>
-
-
-
